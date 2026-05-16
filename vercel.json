@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "http://video01.vpn1p.vpnssh.dpdns.org/$1"
+      "destination": "http://server1.abdla.my.id/$1"
     }
   ]
 }
